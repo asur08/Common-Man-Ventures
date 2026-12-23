@@ -3,141 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Common Man Ventures</title>
-  <meta name="description" content="Privacy Policy for Common Man Ventures. Details regarding data collection, usage, third-party disclosure, and user privacy rights.">
-  
-  <!-- Google Fonts CDN -->
+  <title>Privacy Policy | Common Man Ventures</title>
+  <meta name="description" content="Plain-English Privacy Policy for Common Man Ventures, covering data collection, third-party providers, user rights, and contact information.">
+  <link rel="canonical" href="https://commonmanventures.com/privacy-policy.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#0F766E">
+
+  <meta property="og:title" content="Privacy Policy | Common Man Ventures">
+  <meta property="og:description" content="How Common Man Ventures handles personal data across its website and products.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://commonmanventures.com/privacy-policy.html">
+  <meta property="og:site_name" content="Common Man Ventures">
+  <meta name="twitter:card" content="summary">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Shared CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <!-- Ambient Liquid Background Glows -->
-  <div class="ambient-background" aria-hidden="true">
-    <div class="blob-1"></div>
-    <div class="blob-2"></div>
-    <div class="blob-3"></div>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header Navigation -->
   <header class="site-header">
     <div class="container nav-container">
-      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures Homepage">
-        <span class="logo-mark">CMV</span>
+      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+          </svg>
+        </span>
         <span>Common Man Ventures</span>
       </a>
 
-      <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
-        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      <button type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
         </svg>
       </button>
 
-      <nav>
-        <ul class="nav-menu">
+      <nav aria-label="Primary">
+        <ul class="nav-menu" id="primary-nav">
           <li><a href="index.html" class="nav-link">Home</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="products.html" class="nav-link">Products</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-          <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+          <li><a href="contact.html" class="nav-link nav-cta-link">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="section" style="padding: 4rem 0 2rem;">
-      <div class="container legal-container">
-        <h1 style="font-size: 2.75rem; margin-bottom: 0.75rem;">Privacy Policy</h1>
-        <p style="color: var(--color-text-light); font-size: 0.95rem; margin-bottom: 2rem;">
-          Effective Date: July 26, 2026 | Common Man Ventures, Kochi, Kerala, India
-        </p>
-
-        <!-- Mandatory Visible Legal Disclaimer Box -->
-        <div class="legal-notice-card">
-          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-          </svg>
-          <div class="legal-notice-text">
-            <strong>Important Legal Notice:</strong> This privacy policy is provided as a starting template for Common Man Ventures. It outlines our standard operational data handling practices and should be formally reviewed by qualified legal counsel prior to relying on it for strict regulatory compliance.
-          </div>
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <div class="legal-wrap">
+          <h1 class="page-title">Privacy Policy</h1>
+          <p class="legal-meta">Effective date: July 26, 2026 · Common Man Ventures, Kochi, Kerala, India</p>
         </div>
+      </div>
+    </section>
 
-        <div class="glass-card legal-content" style="padding: 2.5rem;">
-          <h2>1. Overview</h2>
-          <p>
-            Common Man Ventures ("we," "our," or "us"), based in Kochi, Kerala, India, respects your personal privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or interact with our software applications (including TheTutorTrack and Guest House Booking Platform).
-          </p>
+    <section class="section">
+      <div class="container">
+        <div class="legal-wrap">
+          <div class="legal-notice" role="note">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <p><strong>Starting template notice:</strong> This Privacy Policy is a plain-English starting template and should be reviewed by qualified legal counsel before relying on it for formal regulatory compliance.</p>
+          </div>
 
-          <h2>2. Information We Collect</h2>
-          <p>We collect information that you voluntarily provide to us when expressing interest in our products or contacting us directly:</p>
-          <ul>
-            <li><strong>Contact Data:</strong> Name, email address, phone number, and organization name when submitting forms or requesting product demos.</li>
-            <li><strong>Application Operational Data:</strong> Technical logs, usage statistics, and user account metadata required to run our software products reliably.</li>
-          </ul>
+          <div class="legal-prose">
+            <h2>Overview</h2>
+            <p>
+              Common Man Ventures ("we," "our," or "us"), based in Kochi, Kerala, India, respects your privacy. This policy explains how we collect, use, and protect information when you visit this website or use our software products, including TheTutorTrack and the Guest House Booking Platform.
+            </p>
 
-          <h2>3. How We Use Your Information</h2>
-          <p>We use collected data solely for legitimate business operations, including:</p>
-          <ul>
-            <li>Providing, operating, and maintaining our website and software applications.</li>
-            <li>Responding to customer support inquiries and business communications.</li>
-            <li>Improving system performance, security, and feature functionality.</li>
-          </ul>
+            <h2>What data we collect</h2>
+            <p>We collect only the information needed to reply to inquiries and run our products reliably:</p>
+            <ul>
+              <li><strong>Contact details:</strong> Your name, email address, phone number, and organisation when you reach out to us or request access to a product.</li>
+              <li><strong>Operational records:</strong> Basic technical logs, usage details, and account metadata required to operate and secure our software.</li>
+            </ul>
 
-          <h2>4. Data Selling & Disclosure Policy</h2>
-          <p>
-            <strong>We do not sell, rent, or trade your personal data to third parties.</strong> We will only share information with trusted third-party service providers (such as hosting infrastructure or payment processors) who assist us in operating our services under strict confidentiality agreements.
-          </p>
+            <h2>How we use your data</h2>
+            <ul>
+              <li>To provide, operate, and maintain our website and software products.</li>
+              <li>To reply to questions, support requests, and business inquiries.</li>
+              <li>To improve reliability, security, and day-to-day performance.</li>
+            </ul>
 
-          <h2>5. Third-Party Service Providers</h2>
-          <p>
-            Our website and software products may utilize cloud hosting infrastructure (such as Hostinger or AWS) and analytics services. These providers have access to information only as necessary to perform essential technical tasks on our behalf.
-          </p>
+            <h2>No data sold</h2>
+            <p>
+              <strong>We do not sell, rent, or trade personal data to third parties.</strong> We share information only with service providers needed to run our systems under confidentiality obligations.
+            </p>
 
-          <h2>6. User Rights & Controls</h2>
-          <p>Depending on your location, you have rights regarding your personal information, including:</p>
-          <ul>
-            <li>The right to request access to personal data we hold about you.</li>
-            <li>The right to request correction of inaccurate data.</li>
-            <li>The right to request deletion of your personal contact records.</li>
-          </ul>
+            <h2>Third-party service providers</h2>
+            <p>
+              Our website and products rely on third-party hosting and infrastructure providers (such as Hostinger or cloud platforms) to deliver services reliably. These providers process data only as required to perform tasks on our behalf.
+            </p>
 
-          <h2>7. Contact for Privacy Inquiries</h2>
-          <p>
-            If you have any questions or concerns regarding this Privacy Policy or data practices at Common Man Ventures, please contact us via email at <strong><a href="mailto:support@commonmanventures.com">support@commonmanventures.com</a></strong> or write to our registered office in Kochi, Kerala, India: <strong>Muralika, TKRA - 57, Eroor North, Tripunithura, Kochi, Kerala, India</strong>.
-          </p>
+            <h2>Your rights</h2>
+            <ul>
+              <li>Request access to personal information we hold about you.</li>
+              <li>Ask us to correct inaccurate contact or account details.</li>
+              <li>Request deletion of your personal contact records, subject to legal retention obligations.</li>
+            </ul>
+
+            <h2>Contact for privacy questions</h2>
+            <p>
+              Email <a href="mailto:support@commonmanventures.com">support@commonmanventures.com</a> or write to Common Man Ventures, Muralika, TKRA - 57, Eroor North, Tripunithura, Kochi, Kerala, India.
+            </p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand-logo">
-            <span class="logo-mark">CMV</span>
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+              </svg>
+            </span>
             <span>Common Man Ventures</span>
           </a>
-          <p>Independent software company building focused tools for tutors, guest houses, and everyday operators. Based in Kochi, Kerala, India.</p>
+          <p>Independent software company building practical tools for tutors and small hospitality teams. Based in Kochi, Kerala, India.</p>
         </div>
 
         <div>
-          <h4 class="footer-title">Navigation</h4>
+          <h3 class="footer-heading">Company</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="products.html">Products</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-title">Products</h4>
+          <h3 class="footer-heading">Products</h3>
           <ul class="footer-links">
             <li><a href="products.html#thetutortrack">TheTutorTrack</a></li>
             <li><a href="products.html#guesthouse">Guest House Booking</a></li>
@@ -145,7 +154,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Governance</h4>
+          <h3 class="footer-heading">Policies</h3>
           <ul class="footer-links">
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
@@ -154,12 +163,10 @@
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 Common Man Ventures. All rights reserved. Registered in Kochi, Kerala, India.</div>
-        <div>Meta Business Manager Verified Entity</div>
+        <span>© 2026 Common Man Ventures. All rights reserved.</span>
+        <span>Kochi, Kerala, India</span>
       </div>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
 </body>
 </html>

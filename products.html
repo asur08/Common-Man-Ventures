@@ -3,194 +3,209 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Products — Common Man Ventures | TheTutorTrack & Guest House Platform</title>
-  <meta name="description" content="Explore software products built by Common Man Ventures: TheTutorTrack for education management and Guest House Booking Platform for small homestays.">
-  
-  <!-- Google Fonts CDN -->
+  <title>Products | Common Man Ventures</title>
+  <meta name="description" content="Explore products from Common Man Ventures: TheTutorTrack for independent tutors and our Guest House Booking Platform for small homestays.">
+  <link rel="canonical" href="https://commonmanventures.com/products.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#0F766E">
+
+  <meta property="og:title" content="Products from Common Man Ventures">
+  <meta property="og:description" content="TheTutorTrack (live in testing) and the Guest House Booking Platform (in development).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://commonmanventures.com/products.html">
+  <meta property="og:site_name" content="Common Man Ventures">
+  <meta name="twitter:card" content="summary">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Shared CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <!-- Ambient Liquid Background Glows -->
-  <div class="ambient-background" aria-hidden="true">
-    <div class="blob-1"></div>
-    <div class="blob-2"></div>
-    <div class="blob-3"></div>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header Navigation -->
   <header class="site-header">
     <div class="container nav-container">
-      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures Homepage">
-        <span class="logo-mark">CMV</span>
+      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+          </svg>
+        </span>
         <span>Common Man Ventures</span>
       </a>
 
-      <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
-        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      <button type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
         </svg>
       </button>
 
-      <nav>
-        <ul class="nav-menu">
+      <nav aria-label="Primary">
+        <ul class="nav-menu" id="primary-nav">
           <li><a href="index.html" class="nav-link">Home</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="products.html" class="nav-link active">Products</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-          <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+          <li><a href="products.html" class="nav-link active" aria-current="page">Products</a></li>
+          <li><a href="contact.html" class="nav-link nav-cta-link">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Page Header -->
-    <section class="section" style="padding: 4rem 0 2rem;">
+  <main id="main-content">
+    <section class="page-header">
       <div class="container">
-        <div style="max-width:720px;">
-          <div class="badge-pill" style="margin-bottom:1rem;">
-            <span class="dot"></span>
-            <span>Product Portfolio</span>
-          </div>
-          <h1 style="font-size: 3rem; margin-bottom: 1.25rem;">Software built for specific, real-world problems.</h1>
-          <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.6;">
-            We build specialized software platforms that help small institutions and hospitality managers streamline their day-to-day operations with speed and precision.
+        <div class="page-header-inner">
+          <h1 class="page-title">Two focused products under one roof.</h1>
+          <p class="page-lead">
+            Both products are owned and operated by Common Man Ventures. Each one solves a specific daily problem for a small business or independent educator.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Product Showcase Detailed Section -->
     <section class="section">
       <div class="container">
-        <div style="display:flex; flex-direction:column; gap:4rem;">
-          
-          <!-- Product 1: TheTutorTrack -->
-          <article id="thetutortrack" class="glass-card" style="padding: 3rem;">
-            <div class="product-card-header" style="margin-bottom:1.5rem;">
+        <div class="product-detail-stack">
+          <article id="thetutortrack" class="product-detail product-detail-tt">
+            <div class="product-detail-head">
               <div>
-                <div class="badge-pill" style="margin-bottom:0.75rem;">Education Technology</div>
-                <h2 style="font-size: 2.25rem; margin-bottom: 0.5rem;">TheTutorTrack</h2>
+                <p class="product-detail-category category-tt">Education software</p>
+                <h2 class="product-detail-title">TheTutorTrack</h2>
               </div>
-              <span class="mockup-tag tag-live" style="font-size:0.85rem; padding:0.35rem 0.8rem;">Live in Testing</span>
+              <span class="status-badge status-live"><span class="status-dot" aria-hidden="true"></span>Live in testing</span>
             </div>
 
-            <p style="font-size: 1.1rem; color: var(--color-text-muted); margin-bottom: 2rem; max-width: 800px;">
-              An education management platform engineered specifically for independent tutors and small coaching institutes. TheTutorTrack eliminates repetitive administrative paperwork so educators can focus on student outcomes.
-            </p>
+            <div class="product-detail-body">
+              <p class="product-detail-intro">
+                An education management platform built for independent tutors and small coaching institutes. TheTutorTrack reduces repetitive grading and paperwork so teachers can spend more time with students.
+              </p>
 
-            <div class="grid-3" style="margin-bottom: 2.5rem;">
-              <div style="background: rgba(255,255,255,0.7); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--glass-border-outer);">
-                <div class="product-icon" style="margin-bottom: 1rem;">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h0.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <div class="grid-3">
+                <div class="feature-tile">
+                  <div class="product-icon icon-tt" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                  </div>
+                  <h3>AI answer sheet grading</h3>
+                  <p>Photograph handwritten answer sheets to draft marks, feedback, and per-question breakdowns for teacher review.</p>
                 </div>
-                <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">AI Answer Sheet Grading</h3>
-                <p style="font-size: 0.9rem; color: var(--color-text-muted);">Snap a photo of handwritten answer sheets to get instant AI-assisted grading feedback, mark allocations, and question-by-question error analysis.</p>
+
+                <div class="feature-tile">
+                  <div class="product-icon icon-tt" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                    </svg>
+                  </div>
+                  <h3>Auto-generated quizzes</h3>
+                  <p>Create targeted practice quizzes from syllabus topics and areas where students need another pass.</p>
+                </div>
+
+                <div class="feature-tile">
+                  <div class="product-icon icon-tt" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                  </div>
+                  <h3>Separate role dashboards</h3>
+                  <p>Dedicated views for tutors running batches, students checking tests, and parents tracking progress.</p>
+                </div>
               </div>
 
-              <div style="background: rgba(255,255,255,0.7); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--glass-border-outer);">
-                <div class="product-icon" style="margin-bottom: 1rem;">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
-                </div>
-                <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Auto Quiz Generator</h3>
-                <p style="font-size: 0.9rem; color: var(--color-text-muted);">Generate custom practice quizzes in seconds based on specific syllabus topics, difficulty tiers, and past performance gaps.</p>
+              <div class="product-detail-foot">
+                <span class="phase-note">Current status: Live in testing with early tutors and small institutes.</span>
+                <a href="contact.html" class="btn btn-tt">Ask about TheTutorTrack</a>
               </div>
-
-              <div style="background: rgba(255,255,255,0.7); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--glass-border-outer);">
-                <div class="product-icon" style="margin-bottom: 1rem;">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-                </div>
-                <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Multi-Role Dashboards</h3>
-                <p style="font-size: 0.9rem; color: var(--color-text-muted);">Separate, tailored portals for Tutors (management), Students (learning & tests), and Parents (real-time progress reports).</p>
-              </div>
-            </div>
-
-            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-top:1.5rem; border-top:1px solid var(--glass-border-outer);">
-              <span style="font-size:0.9rem; color:var(--color-text-light);">Current Phase: Active Pilot Testing with Select Institutes</span>
-              <a href="contact.html" class="btn btn-primary">Inquire About Pilot Program</a>
             </div>
           </article>
 
-          <!-- Product 2: Guest House Booking Platform -->
-          <article id="guesthouse" class="glass-card" style="padding: 3rem;">
-            <div class="product-card-header" style="margin-bottom:1.5rem;">
+          <article id="guesthouse" class="product-detail product-detail-gh">
+            <div class="product-detail-head">
               <div>
-                <div class="badge-pill" style="margin-bottom:0.75rem;">Hospitality Software</div>
-                <h2 style="font-size: 2.25rem; margin-bottom: 0.5rem;">Guest House Booking Platform</h2>
+                <p class="product-detail-category category-gh">Hospitality software</p>
+                <h2 class="product-detail-title">Guest House Booking Platform</h2>
               </div>
-              <span class="mockup-tag tag-dev" style="font-size:0.85rem; padding:0.35rem 0.8rem;">In Development</span>
+              <span class="status-badge status-dev"><span class="status-dot" aria-hidden="true"></span>In development</span>
             </div>
 
-            <p style="font-size: 1.1rem; color: var(--color-text-muted); margin-bottom: 2rem; max-width: 800px;">
-              A simple, lightweight booking management system built specifically for small guest houses, boutique homestays, and bed-and-breakfasts that currently manage reservations through phone calls and WhatsApp messages.
-            </p>
+            <div class="product-detail-body">
+              <p class="product-detail-intro">
+                A lightweight booking and room management system sized for small guest houses and homestays that currently coordinate stays over phone calls and WhatsApp.
+              </p>
 
-            <div class="grid-3" style="margin-bottom: 2.5rem;">
-              <div style="background: rgba(255,255,255,0.7); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--glass-border-outer);">
-                <div class="product-icon" style="margin-bottom: 1rem;">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <div class="grid-3">
+                <div class="feature-tile">
+                  <div class="product-icon icon-gh" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                    </svg>
+                  </div>
+                  <h3>Clear room and reservation list</h3>
+                  <p>Keep track of open rooms, check-ins, check-outs, and blocked dates from one simple screen.</p>
                 </div>
-                <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Visual Room Calendar</h3>
-                <p style="font-size: 0.9rem; color: var(--color-text-muted);">Single-screen view of all room availabilities, check-ins, check-outs, and maintenance blocks.</p>
+
+                <div class="feature-tile">
+                  <div class="product-icon icon-gh" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                    </svg>
+                  </div>
+                  <h3>WhatsApp-friendly booking flow</h3>
+                  <p>Fits the way guests already inquire so confirmations, directions, and receipts flow straight over chat.</p>
+                </div>
+
+                <div class="feature-tile">
+                  <div class="product-icon icon-gh" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                  </div>
+                  <h3>Built for direct stays</h3>
+                  <p>Helps small properties stay organized on direct bookings instead of managing everything in chat history.</p>
+                </div>
               </div>
 
-              <div style="background: rgba(255,255,255,0.7); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--glass-border-outer);">
-                <div class="product-icon" style="margin-bottom: 1rem;">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-                </div>
-                <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">WhatsApp Integration</h3>
-                <p style="font-size: 0.9rem; color: var(--color-text-muted);">Send automated booking confirmations, direction pins, and payment receipts straight to guests' WhatsApp.</p>
+              <div class="product-detail-foot">
+                <span class="phase-note">Current status: Active development ahead of early testing.</span>
+                <a href="contact.html" class="btn btn-gh">Request early access</a>
               </div>
-
-              <div style="background: rgba(255,255,255,0.7); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--glass-border-outer);">
-                <div class="product-icon" style="margin-bottom: 1rem;">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                </div>
-                <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Zero Commissions</h3>
-                <p style="font-size: 0.9rem; color: var(--color-text-muted);">Empowers property owners to handle direct reservations without paying 15-25% commission fees to online aggregators.</p>
-              </div>
-            </div>
-
-            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-top:1.5rem; border-top:1px solid var(--glass-border-outer);">
-              <span style="font-size:0.9rem; color:var(--color-text-light);">Current Phase: Active Engineering & Closed Beta Preparation</span>
-              <a href="contact.html" class="btn btn-secondary">Request Early Access</a>
             </div>
           </article>
-
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand-logo">
-            <span class="logo-mark">CMV</span>
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+              </svg>
+            </span>
             <span>Common Man Ventures</span>
           </a>
-          <p>Independent software company building focused tools for tutors, guest houses, and everyday operators. Based in Kochi, Kerala, India.</p>
+          <p>Independent software company building practical tools for tutors and small hospitality teams. Based in Kochi, Kerala, India.</p>
         </div>
 
         <div>
-          <h4 class="footer-title">Navigation</h4>
+          <h3 class="footer-heading">Company</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="products.html">Products</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-title">Products</h4>
+          <h3 class="footer-heading">Products</h3>
           <ul class="footer-links">
             <li><a href="products.html#thetutortrack">TheTutorTrack</a></li>
             <li><a href="products.html#guesthouse">Guest House Booking</a></li>
@@ -198,7 +213,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Governance</h4>
+          <h3 class="footer-heading">Policies</h3>
           <ul class="footer-links">
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
@@ -207,12 +222,10 @@
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 Common Man Ventures. All rights reserved. Registered in Kochi, Kerala, India.</div>
-        <div>Meta Business Manager Verified Entity</div>
+        <span>© 2026 Common Man Ventures. All rights reserved.</span>
+        <span>Kochi, Kerala, India</span>
       </div>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
 </body>
 </html>

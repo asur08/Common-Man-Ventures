@@ -3,138 +3,149 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terms of Service — Common Man Ventures</title>
-  <meta name="description" content="Terms of Service for Common Man Ventures. Governs site use, intellectual property rights, warranty disclaimers, and legal conditions.">
-  
-  <!-- Google Fonts CDN -->
+  <title>Terms of Service | Common Man Ventures</title>
+  <meta name="description" content="Plain-English Terms of Service for the Common Man Ventures website covering site use, intellectual property, warranties, and updates.">
+  <link rel="canonical" href="https://commonmanventures.com/terms.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#0F766E">
+
+  <meta property="og:title" content="Terms of Service | Common Man Ventures">
+  <meta property="og:description" content="Terms governing the use of the Common Man Ventures website.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://commonmanventures.com/terms.html">
+  <meta property="og:site_name" content="Common Man Ventures">
+  <meta name="twitter:card" content="summary">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Shared CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <!-- Ambient Liquid Background Glows -->
-  <div class="ambient-background" aria-hidden="true">
-    <div class="blob-1"></div>
-    <div class="blob-2"></div>
-    <div class="blob-3"></div>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header Navigation -->
   <header class="site-header">
     <div class="container nav-container">
-      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures Homepage">
-        <span class="logo-mark">CMV</span>
+      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+          </svg>
+        </span>
         <span>Common Man Ventures</span>
       </a>
 
-      <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
-        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      <button type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
         </svg>
       </button>
 
-      <nav>
-        <ul class="nav-menu">
+      <nav aria-label="Primary">
+        <ul class="nav-menu" id="primary-nav">
           <li><a href="index.html" class="nav-link">Home</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="products.html" class="nav-link">Products</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-          <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+          <li><a href="contact.html" class="nav-link nav-cta-link">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="section" style="padding: 4rem 0 2rem;">
-      <div class="container legal-container">
-        <h1 style="font-size: 2.75rem; margin-bottom: 0.75rem;">Terms of Service</h1>
-        <p style="color: var(--color-text-light); font-size: 0.95rem; margin-bottom: 2rem;">
-          Effective Date: July 26, 2026 | Common Man Ventures, Kochi, Kerala, India
-        </p>
-
-        <!-- Mandatory Visible Legal Disclaimer Box -->
-        <div class="legal-notice-card">
-          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-          </svg>
-          <div class="legal-notice-text">
-            <strong>Important Legal Notice:</strong> This Terms of Service document is provided as a starting template for Common Man Ventures. It should be reviewed and customized by legal counsel prior to formal reliance in business operations or dispute resolution.
-          </div>
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <div class="legal-wrap">
+          <h1 class="page-title">Terms of Service</h1>
+          <p class="legal-meta">Effective date: July 26, 2026 · Common Man Ventures, Kochi, Kerala, India</p>
         </div>
+      </div>
+    </section>
 
-        <div class="glass-card legal-content" style="padding: 2.5rem;">
-          <h2>1. Agreement to Terms</h2>
-          <p>
-            By accessing or using the website and online assets of Common Man Ventures ("Company," "we," or "us"), headquartered in Kochi, Kerala, India, you agree to be bound by these Terms of Service. If you do not agree to these terms, please refrain from accessing the site.
-          </p>
+    <section class="section">
+      <div class="container">
+        <div class="legal-wrap">
+          <div class="legal-notice" role="note">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <p><strong>Starting template notice:</strong> These Terms of Service are a plain-English starting template and should be reviewed by qualified legal counsel before relying on them for formal legal compliance.</p>
+          </div>
 
-          <h2>2. Permitted Use</h2>
-          <p>
-            This website is provided for informational purposes, allowing potential clients, partners, and users to learn about Common Man Ventures and our software product ecosystem (including TheTutorTrack and Guest House Booking Platform). You agree not to misuse the website, attempt unauthorized access, or interfere with system performance.
-          </p>
+          <div class="legal-prose">
+            <h2>Agreement to these terms</h2>
+            <p>
+              By accessing this website operated by Common Man Ventures ("we," "our," or "us"), headquartered in Kochi, Kerala, India, you agree to these Terms of Service. If you do not agree, please do not use this site.
+            </p>
 
-          <h2>3. Intellectual Property Rights</h2>
-          <p>
-            All content, brand names, visual logos, software concepts, code, and graphics on this website are the proprietary intellectual property of Common Man Ventures. Unlawful reproduction, redistribution, or modification of any material without prior written consent is strictly prohibited.
-          </p>
+            <h2>Site use</h2>
+            <p>
+              This website provides general information about Common Man Ventures and our software products, including TheTutorTrack and the Guest House Booking Platform. You agree not to misuse the site, attempt unauthorised access, or disrupt its availability.
+            </p>
 
-          <h2>4. Disclaimer of Warranties</h2>
-          <p>
-            This website and its content are provided on an "as-is" and "as-available" basis without warranties of any kind, either express or implied. Common Man Ventures makes no representation regarding the absolute uninterrupted operation or error-free state of this marketing website.
-          </p>
+            <h2>Intellectual property</h2>
+            <p>
+              All brand names, copy, graphics, logos, and code on this website belong to Common Man Ventures unless stated otherwise. Please do not copy, republish, or redistribute material without written permission.
+            </p>
 
-          <h2>5. Limitation of Liability</h2>
-          <p>
-            To the fullest extent permitted by law under Indian jurisdiction, Common Man Ventures shall not be liable for any indirect, incidental, or consequential damages arising out of your access to or inability to access this website.
-          </p>
+            <h2>No warranty</h2>
+            <p>
+              This website and its content are provided "as is" and "as available" without express or implied warranties of any kind. We do not guarantee uninterrupted uptime or that every detail is free from error.
+            </p>
 
-          <h2>6. Governing Law & Jurisdiction</h2>
-          <p>
-            These terms shall be governed by and construed in accordance with the laws of India. Any legal proceedings arising out of these terms shall fall under the exclusive jurisdiction of the courts in Kochi, Kerala, India.
-          </p>
+            <h2>Limitation of liability</h2>
+            <p>
+              To the fullest extent permitted under Indian law, Common Man Ventures is not liable for indirect, incidental, or consequential damages arising from your use of, or inability to use, this website.
+            </p>
 
-          <h2>7. Changes to Terms</h2>
-          <p>
-            We reserve the right to update or modify these Terms of Service at any time. Any changes will be posted on this page with an updated effective date.
-          </p>
+            <h2>Governing law</h2>
+            <p>
+              These terms are governed by the laws of India, with exclusive jurisdiction in the courts of Kochi, Kerala, India.
+            </p>
 
-          <h2>8. Contact Information</h2>
-          <p>
-            For questions regarding these Terms of Service, please contact Common Man Ventures at <strong><a href="mailto:support@commonmanventures.com">support@commonmanventures.com</a></strong> or write to our registered location in Kochi, Kerala, India: <strong>Muralika, TKRA - 57, Eroor North, Tripunithura, Kochi, Kerala, India</strong>.
-          </p>
+            <h2>Changes to these terms</h2>
+            <p>
+              We may update these Terms of Service from time to time. Updates take effect when published on this page with a revised effective date.
+            </p>
+
+            <h2>Contact</h2>
+            <p>
+              Email <a href="mailto:support@commonmanventures.com">support@commonmanventures.com</a> or write to Common Man Ventures, Muralika, TKRA - 57, Eroor North, Tripunithura, Kochi, Kerala, India.
+            </p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand-logo">
-            <span class="logo-mark">CMV</span>
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+              </svg>
+            </span>
             <span>Common Man Ventures</span>
           </a>
-          <p>Independent software company building focused tools for tutors, guest houses, and everyday operators. Based in Kochi, Kerala, India.</p>
+          <p>Independent software company building practical tools for tutors and small hospitality teams. Based in Kochi, Kerala, India.</p>
         </div>
 
         <div>
-          <h4 class="footer-title">Navigation</h4>
+          <h3 class="footer-heading">Company</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="products.html">Products</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-title">Products</h4>
+          <h3 class="footer-heading">Products</h3>
           <ul class="footer-links">
             <li><a href="products.html#thetutortrack">TheTutorTrack</a></li>
             <li><a href="products.html#guesthouse">Guest House Booking</a></li>
@@ -142,7 +153,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Governance</h4>
+          <h3 class="footer-heading">Policies</h3>
           <ul class="footer-links">
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
@@ -151,12 +162,10 @@
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 Common Man Ventures. All rights reserved. Registered in Kochi, Kerala, India.</div>
-        <div>Meta Business Manager Verified Entity</div>
+        <span>© 2026 Common Man Ventures. All rights reserved.</span>
+        <span>Kochi, Kerala, India</span>
       </div>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
 </body>
 </html>

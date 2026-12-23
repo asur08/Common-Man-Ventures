@@ -3,169 +3,160 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — Common Man Ventures | Kochi, Kerala</title>
-  <meta name="description" content="Learn about Common Man Ventures, an independent software studio based in Kochi, Kerala. We build practical software for everyday business workflows.">
-  
-  <!-- Google Fonts CDN -->
+  <title>About | Common Man Ventures</title>
+  <meta name="description" content="About Common Man Ventures, an independent software company in Tripunithura, Kochi, Kerala, focused on practical everyday software.">
+  <link rel="canonical" href="https://commonmanventures.com/about.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#0F766E">
+
+  <meta property="og:title" content="About Common Man Ventures">
+  <meta property="og:description" content="Why we build practical software in Kochi for tutors, guest house owners, and front-desk teams.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://commonmanventures.com/about.html">
+  <meta property="og:site_name" content="Common Man Ventures">
+  <meta name="twitter:card" content="summary">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Shared CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <!-- Ambient Liquid Background Glows -->
-  <div class="ambient-background" aria-hidden="true">
-    <div class="blob-1"></div>
-    <div class="blob-2"></div>
-    <div class="blob-3"></div>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header Navigation -->
   <header class="site-header">
     <div class="container nav-container">
-      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures Homepage">
-        <span class="logo-mark">CMV</span>
+      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+          </svg>
+        </span>
         <span>Common Man Ventures</span>
       </a>
 
-      <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
-        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      <button type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
         </svg>
       </button>
 
-      <nav>
-        <ul class="nav-menu">
+      <nav aria-label="Primary">
+        <ul class="nav-menu" id="primary-nav">
           <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link active">About</a></li>
+          <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
           <li><a href="products.html" class="nav-link">Products</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-          <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+          <li><a href="contact.html" class="nav-link nav-cta-link">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Page Header -->
-    <section class="section" style="padding: 4rem 0 2rem;">
+  <main id="main-content">
+    <section class="page-header">
       <div class="container">
-        <div style="max-width:720px;">
-          <div class="badge-pill" style="margin-bottom:1rem;">
-            <span class="dot"></span>
-            <span>Our Origin & Mission</span>
+        <div class="page-header-inner">
+          <div class="location-line">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span>Tripunithura, Kochi, Kerala</span>
           </div>
-          <h1 style="font-size: 3rem; margin-bottom: 1.25rem;">Built in Kochi. Built for everyday people.</h1>
-          <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.6;">
-            Common Man Ventures was founded on a simple realization: most modern software is engineered for large corporations, leaving small service providers and independent professionals stuck with over-complicated tools or pen and paper.
+          <h1 class="page-title">Built in Kochi for everyday operators.</h1>
+          <p class="page-lead">
+            Most software is built for large corporations with dedicated IT teams. That leaves independent tutors, small coaching centres, and homestay owners choosing between clumsy enterprise software and notebooks. We build the middle ground.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Core Philosophy Section -->
     <section class="section">
       <div class="container">
-        <div class="grid-2" style="align-items: center;">
-          <div class="glass-card" style="padding: 2.5rem;">
-            <h2 style="font-size: 1.75rem; margin-bottom: 1.25rem;">Why "Common Man Ventures"?</h2>
-            <p style="color: var(--color-text-muted); margin-bottom: 1.25rem;">
-              Our name reflects our core target audience. We build software for the actual end users who manage daily operations:
-            </p>
-            <ul style="list-style: none; display:flex; flex-direction:column; gap:0.9rem;">
-              <li style="display:flex; align-items:flex-start; gap:0.75rem;">
-                <span style="color:var(--color-accent); font-weight:700;">•</span>
-                <div>
-                  <strong>The Independent Tutor</strong>
-                  <p style="font-size:0.9rem;">Who spends late hours grading paper answer sheets instead of focusing on teaching.</p>
-                </div>
+        <div class="split-grid">
+          <div class="surface-panel">
+            <h2>Who we build for</h2>
+            <p>Our name reflects the people who actually open our apps every day.</p>
+            <ul class="audience-list">
+              <li class="audience-item audience-item-tt">
+                <strong>The independent tutor</strong>
+                <p>Who spends evenings marking paper answer sheets instead of preparing the next lesson.</p>
               </li>
-              <li style="display:flex; align-items:flex-start; gap:0.75rem;">
-                <span style="color:var(--color-accent); font-weight:700;">•</span>
-                <div>
-                  <strong>The Homestay Owner</strong>
-                  <p style="font-size:0.9rem;">Who loses guest reservations because complex property management systems take too long to update.</p>
-                </div>
+              <li class="audience-item audience-item-gh">
+                <strong>The guest house owner</strong>
+                <p>Who takes bookings over phone calls and WhatsApp and cannot afford bloated hotel suites.</p>
               </li>
-              <li style="display:flex; align-items:flex-start; gap:0.75rem;">
-                <span style="color:var(--color-accent); font-weight:700;">•</span>
-                <div>
-                  <strong>The Front Desk Receptionist</strong>
-                  <p style="font-size:0.9rem;">Who needs simple, instant workflows without mandatory 30-day training programs.</p>
-                </div>
+              <li class="audience-item">
+                <strong>The front-desk receptionist</strong>
+                <p>Who needs clear buttons and instant status updates without weeks of training.</p>
               </li>
             </ul>
           </div>
 
-          <div class="glass-card" style="padding: 2.5rem;">
-            <h2 style="font-size: 1.75rem; margin-bottom: 1.25rem;">Our Operational Principles</h2>
-            
-            <div style="margin-bottom: 1.5rem;">
-              <h3 style="font-size:1.1rem; margin-bottom:0.4rem; color:var(--color-text-main);">1. Practicality Over Complexity</h3>
-              <p style="font-size:0.925rem; color:var(--color-text-muted);">
-                We evaluate every feature by whether it saves time for the end user, not by how flashy it looks in investor presentations.
-              </p>
-            </div>
-
-            <div style="margin-bottom: 1.5rem;">
-              <h3 style="font-size:1.1rem; margin-bottom:0.4rem; color:var(--color-text-main);">2. Transparent Business Compliance</h3>
-              <p style="font-size:0.925rem; color:var(--color-text-muted);">
-                We operate as a properly registered business entity headquartered in Kochi, Kerala, adhering strictly to Indian regulatory standards and business practices.
-              </p>
-            </div>
-
-            <div>
-              <h3 style="font-size:1.1rem; margin-bottom:0.4rem; color:var(--color-text-main);">3. Privacy & Trust First</h3>
-              <p style="font-size:0.925rem; color:var(--color-text-muted);">
-                We do not sell user data. Our business model relies on value delivered through software subscriptions and product utility.
-              </p>
+          <div class="surface-panel">
+            <h2>How we operate</h2>
+            <div class="principles-list">
+              <div>
+                <h3>Practicality before feature count</h3>
+                <p>Every screen earns its place by saving real minutes in a workday. If a feature only looks good in a slide deck, we leave it out.</p>
+              </div>
+              <div>
+                <h3>Honest, reachable business</h3>
+                <p>Common Man Ventures serves as the parent company behind all our products, with clear ownership, address details, and published policies.</p>
+              </div>
+              <div>
+                <h3>User data stays theirs</h3>
+                <p>We do not sell user data. Our products are built to support tutors, students, parents, and property hosts directly.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Location & Regional Roots Section -->
-    <section class="section section-alt">
+    <section class="section section-subtle">
       <div class="container">
-        <div class="glass-card" style="padding: 3rem; text-align: center; max-width: 800px; margin: 0 auto;">
-          <div class="badge-pill" style="margin-bottom:1.25rem;">📍 Headquarters</div>
-          <h2 class="section-title">Rooted in Kochi, Kerala</h2>
-          <p style="font-size: 1.05rem; color: var(--color-text-muted); max-width: 640px; margin: 0 auto 2rem;">
-            Kochi is a vibrant technological and commercial hub in Southern India. Operating from Kochi allows us to leverage local engineering talent while staying close to the vibrant small business ecosystems across India and beyond.
-          </p>
-          <a href="contact.html" class="btn btn-primary">Connect With Us</a>
+        <div class="kochi-band">
+          <div>
+            <h2>Based in Tripunithura, Kochi</h2>
+            <p>
+              Working out of Kerala keeps us close to the tutors, coaching institutes, and small homestays we build for. Reach out directly if you want to discuss a pilot or partnership.
+            </p>
+          </div>
+          <a href="contact.html" class="btn btn-inverse">Contact our team</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand-logo">
-            <span class="logo-mark">CMV</span>
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M5 17V7h3.2L12 12.6 15.8 7H19v10h-3V11.8L12.6 16h-1.2L8 11.8V17H5z" fill="currentColor"/>
+              </svg>
+            </span>
             <span>Common Man Ventures</span>
           </a>
-          <p>Independent software company building focused tools for tutors, guest houses, and everyday operators. Based in Kochi, Kerala, India.</p>
+          <p>Independent software company building practical tools for tutors and small hospitality teams. Based in Kochi, Kerala, India.</p>
         </div>
 
         <div>
-          <h4 class="footer-title">Navigation</h4>
+          <h3 class="footer-heading">Company</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="products.html">Products</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-title">Products</h4>
+          <h3 class="footer-heading">Products</h3>
           <ul class="footer-links">
             <li><a href="products.html#thetutortrack">TheTutorTrack</a></li>
             <li><a href="products.html#guesthouse">Guest House Booking</a></li>
@@ -173,7 +164,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Governance</h4>
+          <h3 class="footer-heading">Policies</h3>
           <ul class="footer-links">
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
@@ -182,12 +173,10 @@
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 Common Man Ventures. All rights reserved. Registered in Kochi, Kerala, India.</div>
-        <div>Meta Business Manager Verified Entity</div>
+        <span>© 2026 Common Man Ventures. All rights reserved.</span>
+        <span>Kochi, Kerala, India</span>
       </div>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
 </body>
 </html>

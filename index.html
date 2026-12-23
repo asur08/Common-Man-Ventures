@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Common Man Ventures — Software Built for Everyday Operations</title>
+  <meta name="description" content="Common Man Ventures is an independent software product builder based in Kochi, Kerala, India. We build focused software for everyday business problems.">
+  
+  <!-- Google Fonts CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Liquid Background Glows -->
+  <div class="ambient-background" aria-hidden="true">
+    <div class="blob-1"></div>
+    <div class="blob-2"></div>
+    <div class="blob-3"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Common Man Ventures Homepage">
+        <span class="logo-mark">CMV</span>
+        <span>Common Man Ventures</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="badge-pill">
+              <span class="dot"></span>
+              <span>📍 Based in Kochi, Kerala, India</span>
+            </div>
+            <h1 class="hero-title">
+              Software built for the people who <span class="highlight">actually use it.</span>
+            </h1>
+            <p class="hero-subtitle">
+              Common Man Ventures is an independent software studio. We design and launch practical, end-user focused software for tutors, guest house owners, and everyday service teams.
+            </p>
+            <div class="hero-actions">
+              <a href="products.html" class="btn btn-primary">
+                View Our Products
+                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </a>
+              <a href="about.html" class="btn btn-secondary">About Our Philosophy</a>
+            </div>
+            <div class="hero-trust-note">
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>Fully compliant registered business entity • Kochi, India</span>
+            </div>
+          </div>
+
+          <!-- Signature Interactive Liquid Glass Stage -->
+          <div class="hero-stage">
+            <div class="signature-widget">
+              <div class="widget-header">
+                <span class="widget-title">Live Ecosystem Preview</span>
+                <div class="widget-tabs">
+                  <button class="tab-btn active" data-tab="thetutortrack" id="tab-thetutortrack">TheTutorTrack</button>
+                  <button class="tab-btn" data-tab="guesthouse" id="tab-guesthouse">Guest House</button>
+                </div>
+              </div>
+
+              <div class="preview-container">
+                <!-- Preview Pane 1: TheTutorTrack -->
+                <div class="preview-pane active" id="preview-thetutortrack">
+                  <div class="mockup-card">
+                    <div class="mockup-nav">
+                      <strong style="font-size:0.95rem;">TheTutorTrack — Teacher Dashboard</strong>
+                      <span class="mockup-tag tag-live">Live in Testing</span>
+                    </div>
+                    <div style="font-size:0.85rem; color:var(--color-text-muted); margin-bottom:0.75rem;">
+                      Recent AI Answer Sheet Evaluations (Batch 12B):
+                    </div>
+                    <div class="mockup-item">
+                      <span>Evaluation #842 (Mathematics Paper)</span>
+                      <span class="mockup-score">Grade A (92/100)</span>
+                    </div>
+                    <div class="mockup-item">
+                      <span>Evaluation #843 (Physics Quiz)</span>
+                      <span class="mockup-score">Grade B+ (84/100)</span>
+                    </div>
+                    <div class="mockup-item">
+                      <span>Auto-Quiz Generation</span>
+                      <span style="color:var(--color-accent); font-weight:600;">Ready (15 Qs)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Preview Pane 2: Guest House Booking -->
+                <div class="preview-pane" id="preview-guesthouse">
+                  <div class="mockup-card">
+                    <div class="mockup-nav">
+                      <strong style="font-size:0.95rem;">Homestay & Guest House Manager</strong>
+                      <span class="mockup-tag tag-dev">In Development</span>
+                    </div>
+                    <div style="font-size:0.85rem; color:var(--color-text-muted); margin-bottom:0.75rem;">
+                      Direct WhatsApp Reservation Management:
+                    </div>
+                    <div class="mockup-item">
+                      <span>Room 102 (Deluxe Suite)</span>
+                      <span style="color:#047857; font-weight:600;">Confirmed (WhatsApp)</span>
+                    </div>
+                    <div class="mockup-item">
+                      <span>Room 104 (Standard Twin)</span>
+                      <span style="color:#B45309; font-weight:600;">Pending Call</span>
+                    </div>
+                    <div class="mockup-item">
+                      <span>Direct Guest Checkout Flow</span>
+                      <span class="mockup-score">1-Click PDF Bill</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Positioning Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">No bloated enterprise tools. Just practical software.</h2>
+          <p class="section-subtitle">
+            Most software is built for corporate committees. We build software for the person actually doing the work — the individual tutor, the guest house manager, the small business owner.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="glass-card" style="padding: 2rem;">
+            <div class="product-icon" style="margin-bottom:1.25rem;">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+              </svg>
+            </div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Built for Real Users</h3>
+            <p style="font-size: 0.95rem; color: var(--color-text-muted);">
+              Interfaces designed for rapid daily adoption without training manuals or complex onboarding cycles.
+            </p>
+          </div>
+
+          <div class="glass-card" style="padding: 2rem;">
+            <div class="product-icon" style="margin-bottom:1.25rem;">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Compliant & Credible</h3>
+            <p style="font-size: 0.95rem; color: var(--color-text-muted);">
+              Operating from Kochi, Kerala as a transparent, registered parent entity for all our proprietary software products.
+            </p>
+          </div>
+
+          <div class="glass-card" style="padding: 2rem;">
+            <div class="product-icon" style="margin-bottom:1.25rem;">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Focused Execution</h3>
+            <p style="font-size: 0.95rem; color: var(--color-text-muted);">
+              We focus on solving specific operational friction points rather than building bloated feature sets nobody uses.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Highlights Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Our Active Product Portfolio</h2>
+          <p class="section-subtitle">Common Man Ventures operates two core products currently in live testing and active development.</p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Product 1 -->
+          <div class="glass-card product-card">
+            <div class="product-card-header">
+              <div class="product-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                </svg>
+              </div>
+              <span class="mockup-tag tag-live">Live in Testing</span>
+            </div>
+            <h3 class="product-card-title">TheTutorTrack</h3>
+            <p class="product-card-desc">
+              An education management platform tailored for independent tutors and small coaching institutes. Automates answer sheet evaluation and quiz generation.
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>AI-assisted grading from photographed answer sheets</span>
+              </li>
+              <li class="feature-item">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>Auto-generated customized student quizzes</span>
+              </li>
+              <li class="feature-item">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>Dedicated dashboards for Tutors, Students & Parents</span>
+              </li>
+            </ul>
+            <a href="products.html#thetutortrack" class="btn btn-secondary" style="width:100%;">Read Product Details</a>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="glass-card product-card">
+            <div class="product-card-header">
+              <div class="product-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                </svg>
+              </div>
+              <span class="mockup-tag tag-dev">In Development</span>
+            </div>
+            <h3 class="product-card-title">Guest House Booking Platform</h3>
+            <p class="product-card-desc">
+              A simplified reservation management engine built for small guest houses and homestays who currently run bookings via phone calls & WhatsApp.
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>Simple room & calendar availability management</span>
+              </li>
+              <li class="feature-item">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>WhatsApp-friendly guest reservation flows</span>
+              </li>
+              <li class="feature-item">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>Zero complex OTA setup required</span>
+              </li>
+            </ul>
+            <a href="products.html#guesthouse" class="btn btn-secondary" style="width:100%;">Read Product Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-mark">CMV</span>
+            <span>Common Man Ventures</span>
+          </a>
+          <p>Independent software company building focused tools for tutors, guest houses, and everyday operators. Based in Kochi, Kerala, India.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Products</h4>
+          <ul class="footer-links">
+            <li><a href="products.html#thetutortrack">TheTutorTrack</a></li>
+            <li><a href="products.html#guesthouse">Guest House Booking</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Governance</h4>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Common Man Ventures. All rights reserved. Registered in Kochi, Kerala, India.</div>
+        <div>Meta Business Manager Verified Entity</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

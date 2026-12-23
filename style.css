@@ -30,16 +30,22 @@
   --tt-live-text: #046c4e;
   --tt-live-border: #9adbc0;
 
-  /* Product 2 — Guest House Booking (Malabar Marigold & WhatsApp Green) */
-  --gh-accent: #b45309;
-  --gh-hover: #92400e;
-  --gh-tint: #fef4e2;
-  --gh-border: #f3cf94;
-  --gh-dev-bg: #fef4e2;
-  --gh-dev-text: #92400e;
-  --gh-dev-border: #edc177;
-  --gh-wa-bg: #e7f6ec;
-  --gh-wa-text: #166534;
+  /* Product 2 — The Homely Baker (Warm Bakery Amber) */
+  --hb-accent: #b45309;
+  --hb-hover: #92400e;
+  --hb-tint: #fef4e2;
+  --hb-border: #f3cf94;
+  --hb-wa-bg: #e7f6ec;
+  --hb-wa-text: #166534;
+
+  /* Client Project — Kenzae (Boutique Plum / Rose) */
+  --kz-accent: #9d174d;
+  --kz-hover: #831843;
+  --kz-tint: #fdf2f8;
+  --kz-border: #f5c2d9;
+  --kz-badge-bg: #fce7f3;
+  --kz-badge-text: #831843;
+  --kz-badge-border: #f0b0cf;
 
   /* Semantic Feedback */
   --info-bg: #eef5ff;
@@ -413,13 +419,23 @@ img, svg {
   color: #ffffff;
 }
 
-.btn-gh {
-  background: var(--gh-accent);
+.btn-hb {
+  background: var(--hb-accent);
   color: #ffffff;
 }
 
-.btn-gh:hover {
-  background: var(--gh-hover);
+.btn-hb:hover {
+  background: var(--hb-hover);
+  color: #ffffff;
+}
+
+.btn-kz {
+  background: var(--kz-accent);
+  color: #ffffff;
+}
+
+.btn-kz:hover {
+  background: var(--kz-hover);
   color: #ffffff;
 }
 
@@ -487,10 +503,10 @@ img, svg {
   border-color: var(--tt-live-border);
 }
 
-.status-dev {
-  background: var(--gh-dev-bg);
-  color: var(--gh-dev-text);
-  border-color: var(--gh-dev-border);
+.status-client {
+  background: var(--kz-badge-bg);
+  color: var(--kz-badge-text);
+  border-color: var(--kz-badge-border);
 }
 
 /* 6. Homepage Hero — Calm Paper + One Rich Dual-Product Glass Stage */
@@ -588,8 +604,13 @@ img, svg {
   outline-offset: -1px;
 }
 
-.product-stage[data-active-product="guesthouse"] {
-  outline: 1px solid var(--gh-border);
+.product-stage[data-active-product="homelybaker"] {
+  outline: 1px solid var(--hb-border);
+  outline-offset: -1px;
+}
+
+.product-stage[data-active-product="kenzae"] {
+  outline: 1px solid var(--kz-border);
   outline-offset: -1px;
 }
 
@@ -642,10 +663,16 @@ img, svg {
   box-shadow: 0 4px 12px rgba(29, 78, 216, 0.28);
 }
 
-.stage-tab[data-theme="guesthouse"].is-active {
-  background: var(--gh-accent);
+.stage-tab[data-theme="homelybaker"].is-active {
+  background: var(--hb-accent);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(180, 83, 9, 0.28);
+}
+
+.stage-tab[data-theme="kenzae"].is-active {
+  background: var(--kz-accent);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(157, 23, 77, 0.26);
 }
 
 /* Mockup Screens inside the Stage */
@@ -686,9 +713,14 @@ img, svg {
   border-bottom-color: var(--tt-border);
 }
 
-.mock-banner-gh {
-  background: var(--gh-tint);
-  border-bottom-color: var(--gh-border);
+.mock-banner-hb {
+  background: var(--hb-tint);
+  border-bottom-color: var(--hb-border);
+}
+
+.mock-banner-kz {
+  background: var(--kz-tint);
+  border-bottom-color: var(--kz-border);
 }
 
 .mock-title {
@@ -750,13 +782,18 @@ img, svg {
 }
 
 .chip-green {
-  background: var(--gh-wa-bg);
-  color: var(--gh-wa-text);
+  background: var(--hb-wa-bg);
+  color: var(--hb-wa-text);
 }
 
 .chip-amber {
-  background: var(--gh-tint);
-  color: var(--gh-hover);
+  background: var(--hb-tint);
+  color: var(--hb-hover);
+}
+
+.chip-plum {
+  background: var(--kz-badge-bg);
+  color: var(--kz-badge-text);
 }
 
 .chip-brand {
@@ -876,8 +913,8 @@ img, svg {
   border-top-color: var(--tt-accent);
 }
 
-.principle-item-marigold {
-  border-top-color: var(--gh-accent);
+.principle-item-amber {
+  border-top-color: var(--hb-accent);
 }
 
 .principle-title {
@@ -923,9 +960,14 @@ img, svg {
   border-bottom-color: var(--tt-border);
 }
 
-.product-card-gh .product-card-top {
-  background: var(--gh-tint);
-  border-bottom-color: var(--gh-border);
+.product-card-hb .product-card-top {
+  background: var(--hb-tint);
+  border-bottom-color: var(--hb-border);
+}
+
+.product-card-kz .product-card-top {
+  background: var(--kz-tint);
+  border-bottom-color: var(--kz-border);
 }
 
 .product-icon {
@@ -947,8 +989,13 @@ img, svg {
   color: #ffffff;
 }
 
-.icon-gh {
-  background: var(--gh-accent);
+.icon-hb {
+  background: var(--hb-accent);
+  color: #ffffff;
+}
+
+.icon-kz {
+  background: var(--kz-accent);
   color: #ffffff;
 }
 
@@ -1003,8 +1050,120 @@ img, svg {
   color: var(--tt-accent);
 }
 
-.check-gh svg {
-  color: var(--gh-accent);
+.check-hb svg {
+  color: var(--hb-accent);
+}
+
+.check-kz svg {
+  color: var(--kz-accent);
+}
+
+/* Action Row & Client Showcase */
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.card-actions .btn {
+  flex: 1 1 auto;
+}
+
+.client-banner {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  background: var(--bg-surface);
+  border: 1px solid var(--kz-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+@media (min-width: 840px) {
+  .client-banner {
+    grid-template-columns: 1.35fr 0.65fr;
+    align-items: stretch;
+  }
+}
+
+.client-banner-main {
+  padding: 1.65rem;
+}
+
+@media (min-width: 768px) {
+  .client-banner-main {
+    padding: 2rem 2.25rem;
+  }
+}
+
+.client-banner-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.client-banner-main h3 {
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  margin-bottom: 0.55rem;
+}
+
+.client-banner-main p {
+  font-size: 0.98rem;
+  max-width: 58ch;
+  margin-bottom: 1.35rem;
+}
+
+.client-banner-aside {
+  background: var(--kz-tint);
+  border-top: 1px solid var(--kz-border);
+  padding: 1.5rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+@media (min-width: 840px) {
+  .client-banner-aside {
+    border-top: 0;
+    border-left: 1px solid var(--kz-border);
+    padding: 2rem;
+  }
+}
+
+.client-meta-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--kz-accent);
+}
+
+.client-meta-value {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.section-subhead {
+  margin-top: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-subhead h2 {
+  font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+  margin-bottom: 0.35rem;
+}
+
+.section-subhead p {
+  font-size: 0.98rem;
+  max-width: 60ch;
+}
+
+.product-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
 }
 
 /* 8. Products Page — Detailed Showcase */
@@ -1043,9 +1202,14 @@ img, svg {
   border-bottom-color: var(--tt-border);
 }
 
-.product-detail-gh .product-detail-head {
-  background: var(--gh-tint);
-  border-bottom-color: var(--gh-border);
+.product-detail-hb .product-detail-head {
+  background: var(--hb-tint);
+  border-bottom-color: var(--hb-border);
+}
+
+.product-detail-kz .product-detail-head {
+  background: var(--kz-tint);
+  border-bottom-color: var(--kz-border);
 }
 
 .product-detail-category {
@@ -1058,8 +1222,12 @@ img, svg {
   color: var(--tt-accent);
 }
 
-.category-gh {
-  color: var(--gh-hover);
+.category-hb {
+  color: var(--hb-hover);
+}
+
+.category-kz {
+  color: var(--kz-accent);
 }
 
 .product-detail-title {
@@ -1080,6 +1248,15 @@ img, svg {
   font-size: 1.05rem;
   max-width: 68ch;
   margin-bottom: 1.75rem;
+}
+
+.product-detail-intro code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+  background: var(--hb-tint);
+  color: var(--hb-hover);
+  padding: 0.12rem 0.4rem;
+  border-radius: 5px;
 }
 
 .feature-tile {
@@ -1159,8 +1336,12 @@ img, svg {
   border-left-color: var(--tt-accent);
 }
 
-.audience-item-gh {
-  border-left-color: var(--gh-accent);
+.audience-item-hb {
+  border-left-color: var(--hb-accent);
+}
+
+.audience-item-kz {
+  border-left-color: var(--kz-accent);
 }
 
 .audience-item strong {
